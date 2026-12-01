@@ -1,0 +1,1 @@
+Chronoscape Courier is a text-based console game where you play as a Temporal Courier delivering packages across historical eras. Manage your Temporal Energy and avoid paradoxes while completing deliveries. Run the game using 'node chronoscape_courier.js'.

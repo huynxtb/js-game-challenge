@@ -1,0 +1,1 @@
+Welcome to Lumina Weaver! Manage your microscopic bioluminescent organism in a dark fluid. Commands: move, absorb, grow, reproduce, emit, defend, quit. Run the game using 'node lumina_weaver.js'.

@@ -1,0 +1,1 @@
+Mystic Cartographer is a console-based game where players explore an enchanted world, collect magical resources, and chart unknown territories while facing mystical challenges. To play, save the code in a file named mystic_cartographer.js and run it using the command 'node mystic_cartographer.js'.

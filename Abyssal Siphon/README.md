@@ -1,0 +1,1 @@
+Abyssal Siphon is a terminal-based resource management game where you command a deep-sea extraction rig to harvest Aetherium Shards. Manage your resources wisely to avoid catastrophic failures while aiming to collect 500 shards within 30 cycles. To run the game, use the command 'node abyssal_siphon.js' in your terminal.

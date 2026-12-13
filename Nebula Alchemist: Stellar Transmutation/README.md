@@ -1,0 +1,1 @@
+Nebula Alchemist: Stellar Transmutation is a text-based console game where you manage resources to transmute cosmic debris into an Aether Core. Run the game using 'node nebula_alchemist.js' in your terminal.

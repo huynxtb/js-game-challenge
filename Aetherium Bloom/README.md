@@ -1,0 +1,1 @@
+Aetherium Bloom is a text-based resource management game where you play as an Aether-Gardener cultivating a rare plant in a desolate alien environment. Use Node.js to run the game with 'node aetherium_bloom.js'.

@@ -1,0 +1,1 @@
+Aetherium Automaton Architect is a console-based resource management game where players build automatons in a steampunk world. To play, save the code in a file named 'automatonArchitect.js' and run it using the command 'node automatonArchitect.js'.

@@ -1,0 +1,1 @@
+In 'Synaptic Scribe', you play as a neural archivist restoring an AI's memory. Manage Memory Integrity, Synaptic Bandwidth, and Coherence to win. Run the game with 'node synaptic_scribe.js'.
